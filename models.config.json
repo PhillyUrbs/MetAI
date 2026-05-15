@@ -1,0 +1,40 @@
+{
+  "models": [
+    {
+      "id": "gpt-4o-mini",
+      "label": "GPT-4o mini",
+      "deploymentName": "gpt-4o-mini",
+      "maxTokens": 4096
+    },
+    {
+      "id": "gpt-4o",
+      "label": "GPT-4o",
+      "deploymentName": "gpt-4o",
+      "maxTokens": 4096
+    },
+    {
+      "id": "deepseek-r1",
+      "label": "DeepSeek R1 (0528)",
+      "deploymentName": "DeepSeek-R1-0528",
+      "maxTokens": 4096
+    },
+    {
+      "id": "mistral-large-3",
+      "label": "Mistral Large 3 (Sonnet-style)",
+      "deploymentName": "Mistral-Large-3",
+      "maxTokens": 4096
+    },
+    {
+      "id": "grok-4.3",
+      "label": "Grok 4.3",
+      "deploymentName": "grok-4.3",
+      "maxTokens": 4096
+    },
+    {
+      "id": "llama-4-maverick",
+      "label": "Llama 4 Maverick 17B",
+      "deploymentName": "Llama-4-Maverick-17B-128E-Instruct-FP8",
+      "maxTokens": 4096
+    }
+  ]
+}
